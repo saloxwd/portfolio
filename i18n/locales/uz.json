@@ -1,0 +1,158 @@
+{
+  "nav": {
+    "skills": "Ko'nikmalar",
+    "projects": "Loyihalar",
+    "about": "Men haqimda",
+    "services": "Xizmatlar",
+    "contact": "Aloqa",
+    "theme": "Mavzuni almashtirish",
+    "menu": "Menyuni ochish"
+  },
+  "hero": {
+    "greeting": "Salom, men",
+    "role": "Frontend dasturchi",
+    "tagline": "Vue, Nuxt va React bilan zamonaviy saytlar quraman, Python va aiogram'da Telegram botlar yozaman. G'oyani ishlaydigan mahsulotga aylantiraman.",
+    "ctaProjects": "Loyihalarni ko'rish",
+    "ctaContact": "Bog'lanish"
+  },
+  "skills": {
+    "title": "Ko'nikmalar",
+    "subtitle": "Loyihalarimda ishlatadigan texnologiyalar.",
+    "groups": {
+      "frontend": {
+        "name": "Frontend",
+        "desc": "Foydalanuvchi ko'radigan va bosadigan hamma narsa: sahifalar, animatsiyalar, interfeyslar."
+      },
+      "backend": {
+        "name": "Backend va botlar",
+        "desc": "Telegram botlar va ularning ortidagi mantiq."
+      },
+      "ai": {
+        "name": "AI bilan ishlash",
+        "desc": "Har bir loyihamda AI vositalaridan foydalanaman."
+      }
+    },
+    "items": {
+      "js": {
+        "desc": "Saytning mantiqi va interaktivligi uchun asosiy tilim."
+      },
+      "vue": {
+        "desc": "Komponentlarga asoslangan interfeyslar qurish."
+      },
+      "nuxt": {
+        "desc": "Tez, SEO'ga mos va ko'p tilli saytlar."
+      },
+      "react": {
+        "desc": "Murakkab interfeyslar va qayta ishlatiladigan komponentlar."
+      },
+      "tailwind": {
+        "desc": "Tez, izchil va moslashuvchan dizayn."
+      },
+      "python": {
+        "desc": "Botlar va oddiy backend vazifalar uchun."
+      },
+      "aiogram": {
+        "desc": "Telegram botlar: menyular, holatlar, ko'p funksiyali tizimlar."
+      },
+      "aiwork": {
+        "name": "AI yordamida ishlash",
+        "desc": "Tez prototiplash, kod yozish va g'oyalarni sinab ko'rish."
+      }
+    }
+  },
+  "projects": {
+    "title": "Loyihalar",
+    "soon": "Tez orada",
+    "desc": "Yangi loyihalar ustida ishlayapman. Tayyor bo'lgach, shu yerda ko'rasiz."
+  },
+  "about": {
+    "title": "Men haqimda",
+    "text": "Men frontend dasturchiman. Vue, Nuxt va React bilan zamonaviy saytlar quraman, Python va aiogram'da esa Telegram botlar yozaman. Katta e-commerce saytdan tortib o'z platformalarimgacha bir necha loyiha qilganman va har safar yangi narsa o'rganishda davom etaman. Ishimda AI vositalaridan keng foydalanaman, bu menga g'oyani tezroq ishlaydigan mahsulotga aylantirishga yordam beradi."
+  },
+  "services": {
+    "title": "Xizmatlar",
+    "subtitle": "Men sizga nima qilib bera olaman.",
+    "items": {
+      "web": {
+        "name": "Sayt va landing sahifalar",
+        "desc": "Biznes, shaxsiy brend yoki mahsulot uchun tez, chiroyli va telefonda yaxshi ishlaydigan sayt.",
+        "l1": "Zamonaviy dizayn",
+        "l2": "Telefonga moslashuv",
+        "l3": "Ko'p tilli (uz/en/ru)",
+        "l4": "SEO uchun tayyor"
+      },
+      "shop": {
+        "name": "Onlayn do'kon (e-commerce)",
+        "desc": "Mahsulotlar katalogi, savat va buyurtma berish: sotuvni internetga olib chiqadigan to'liq do'kon.",
+        "l1": "Mahsulotlar katalogi",
+        "l2": "Savat va buyurtma",
+        "l3": "Yozilish va so'rov shakllari",
+        "l4": "Telefonda qulay xarid"
+      },
+      "bot": {
+        "name": "Telegram botlar",
+        "desc": "O'quv markazi, do'kon yoki xizmat uchun: menyular, buyurtma qabul qilish va ko'p funksiyali botlar.",
+        "l1": "Menyu va tugmalar",
+        "l2": "Buyurtma va so'rovlar",
+        "l3": "Ko'p funksiyali tizim",
+        "l4": "Python va aiogram"
+      },
+      "ai": {
+        "name": "AI yordamida tezkor ishlab chiqish",
+        "desc": "AI vositalaridan foydalanib, g'oyani tez ishlaydigan mahsulotga aylantiraman.",
+        "l1": "Tez prototip",
+        "l2": "G'oyani sinab ko'rish",
+        "l3": "Aniq bosqichlar",
+        "l4": "Doimiy aloqa"
+      }
+    },
+    "process": "Qanday ishlayman",
+    "steps": {
+      "talk": {
+        "name": "Gaplashamiz",
+        "desc": "Maqsad va vazifangizni birga aniqlaymiz."
+      },
+      "plan": {
+        "name": "Reja va dizayn",
+        "desc": "Tuzilma va ko'rinishni kelishib olamiz."
+      },
+      "build": {
+        "name": "Quraman",
+        "desc": "Ishlab chiqaman va jarayonni ko'rsatib boraman."
+      },
+      "launch": {
+        "name": "Ishga tushiramiz",
+        "desc": "Sinovdan o'tkazib, saytni internetga chiqaramiz."
+      }
+    },
+    "cta": {
+      "title": "Loyihangiz bormi?",
+      "desc": "G'oyangizni yozing, birga qanday amalga oshirishni topamiz.",
+      "btn": "Menga yozing"
+    }
+  },
+  "contact": {
+    "title": "Aloqa",
+    "subtitle": "Loyiha, g'oya yoki savolingiz bormi? Yozing, javob beraman.",
+    "form": {
+      "name": "Ismingiz",
+      "contact": "Telegram, telefon yoki email",
+      "message": "Xabaringiz",
+      "send": "Yuborish",
+      "sending": "Yuborilmoqda..."
+    },
+    "errors": {
+      "name": "Ismingizni kiriting.",
+      "contact": "Aloqa uchun ma'lumot kiriting.",
+      "message": "Xabar kamida 10 ta belgidan iborat bo'lsin.",
+      "rate": "Juda ko'p urinish bo'ldi. Birozdan keyin qayta urinib ko'ring.",
+      "server": "Xabar yuborilmadi. Iltimos, Telegram orqali to'g'ridan-to'g'ri yozing.",
+      "network": "Internet bilan aloqa yo'q. Qayta urinib ko'ring."
+    },
+    "success": {
+      "title": "Rahmat!",
+      "desc": "Xabaringiz yetib keldi. Tez orada javob beraman.",
+      "again": "Yana xabar yozish"
+    }
+  }
+}

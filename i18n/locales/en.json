@@ -1,0 +1,158 @@
+{
+  "nav": {
+    "skills": "Skills",
+    "projects": "Projects",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "theme": "Toggle theme",
+    "menu": "Open menu"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "role": "Frontend developer",
+    "tagline": "I build modern websites with Vue, Nuxt and React, and write Telegram bots with Python and aiogram. I turn ideas into working products.",
+    "ctaProjects": "View projects",
+    "ctaContact": "Get in touch"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "The technologies I use in my projects.",
+    "groups": {
+      "frontend": {
+        "name": "Frontend",
+        "desc": "Everything people see and click: pages, animations and interfaces."
+      },
+      "backend": {
+        "name": "Backend & bots",
+        "desc": "Telegram bots and the logic behind them."
+      },
+      "ai": {
+        "name": "Working with AI",
+        "desc": "I use AI tools in every project I build."
+      }
+    },
+    "items": {
+      "js": {
+        "desc": "My core language for site logic and interactivity."
+      },
+      "vue": {
+        "desc": "Building component-based interfaces."
+      },
+      "nuxt": {
+        "desc": "Fast, SEO-friendly and multilingual websites."
+      },
+      "react": {
+        "desc": "Complex interfaces and reusable components."
+      },
+      "tailwind": {
+        "desc": "Fast, consistent and flexible design."
+      },
+      "python": {
+        "desc": "For bots and simple backend tasks."
+      },
+      "aiogram": {
+        "desc": "Telegram bots: menus, states and multi-feature systems."
+      },
+      "aiwork": {
+        "name": "AI-assisted development",
+        "desc": "Rapid prototyping, writing code and testing ideas quickly."
+      }
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "soon": "Coming soon",
+    "desc": "I'm working on new projects. You'll find them here once they're ready."
+  },
+  "about": {
+    "title": "About me",
+    "text": "I'm a frontend developer. I build modern websites with Vue, Nuxt and React, and I write Telegram bots in Python with aiogram. From a large e-commerce site to platforms of my own, I've worked on several projects, and I keep learning something new every time. I use AI tools extensively in my work, which helps me turn an idea into a working product faster."
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "What I can build for you.",
+    "items": {
+      "web": {
+        "name": "Websites & landing pages",
+        "desc": "Fast, good-looking sites that work well on phones, for a business, a personal brand or a product.",
+        "l1": "Modern design",
+        "l2": "Mobile-first",
+        "l3": "Multilingual (uz/en/ru)",
+        "l4": "SEO-ready"
+      },
+      "shop": {
+        "name": "Online stores (e-commerce)",
+        "desc": "Product catalog, cart and ordering: a complete store that takes your sales online.",
+        "l1": "Product catalog",
+        "l2": "Cart and checkout",
+        "l3": "Sign-up and request forms",
+        "l4": "Easy shopping on mobile"
+      },
+      "bot": {
+        "name": "Telegram bots",
+        "desc": "For a learning center, shop or service: menus, order intake and multi-feature bots.",
+        "l1": "Menus and buttons",
+        "l2": "Orders and requests",
+        "l3": "Multi-feature systems",
+        "l4": "Python and aiogram"
+      },
+      "ai": {
+        "name": "AI-assisted rapid development",
+        "desc": "Using AI tools, I turn an idea into a working product quickly.",
+        "l1": "Quick prototype",
+        "l2": "Testing ideas",
+        "l3": "Clear stages",
+        "l4": "Steady communication"
+      }
+    },
+    "process": "How I work",
+    "steps": {
+      "talk": {
+        "name": "Let's talk",
+        "desc": "We define your goal and task together."
+      },
+      "plan": {
+        "name": "Plan and design",
+        "desc": "We agree on the structure and the look."
+      },
+      "build": {
+        "name": "I build it",
+        "desc": "I develop it and show progress along the way."
+      },
+      "launch": {
+        "name": "Launch",
+        "desc": "After testing, I put the site online."
+      }
+    },
+    "cta": {
+      "title": "Got a project?",
+      "desc": "Tell me your idea and we'll figure out how to make it happen.",
+      "btn": "Message me"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Have a project, an idea or a question? Write to me and I'll reply.",
+    "form": {
+      "name": "Your name",
+      "contact": "Telegram, phone or email",
+      "message": "Your message",
+      "send": "Send message",
+      "sending": "Sending..."
+    },
+    "errors": {
+      "name": "Please enter your name.",
+      "contact": "Please add a way to reach you.",
+      "message": "Message should be at least 10 characters.",
+      "rate": "Too many attempts. Please try again in a bit.",
+      "server": "Message was not sent. Please write to me directly on Telegram.",
+      "network": "No connection. Please try again."
+    },
+    "success": {
+      "title": "Thank you!",
+      "desc": "Your message has arrived. I'll reply soon.",
+      "again": "Write another message"
+    }
+  }
+}
